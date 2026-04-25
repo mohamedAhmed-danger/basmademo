@@ -1,0 +1,13 @@
+version: "3.9"
+services:
+  basmadeomo:
+    build: .
+    container_name: basmadeomo
+    ports:
+      - "7000:7000"
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    restart: always
+      
